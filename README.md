@@ -19,7 +19,7 @@ To understand data cleaning, missing value treatment, categorical encoding and d
 
 1. Loaded the Titanic dataset using Pandas.
 2. Explored the dataset using `info()` and `describe()`.
-3. Handled missing values using mean, median and mode imputation.
+3. Handled missing values using mean , median and mode imputation.
 4. Encoded the Sex column using LabelEncoder.
 5. Encoded the Embarked column using OneHotEncoder.
 6. Visualized passenger age distribution using Matplotlib and Seaborn.
